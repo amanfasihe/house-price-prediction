@@ -15,7 +15,7 @@ The Islamia University Bahawalpur
 
 # 🚀 Live Demo
 
-👉 house-price-prediction-b6vc9vrgdt9znssyeikwqn
+👉 https://house-price-prediction-eoj9qkqx8d2h856dappqhak.streamlit.app/
 
 ---
 
